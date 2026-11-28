@@ -1,6 +1,6 @@
 ========================================================================
    1,344 OPEN COLOR SQUARES PACK (V1.0) - 14 CATEGORIES
-========================================================================
+================================================
 
 Welcome! This is a massive, ready-to-use collection of 1,344 solid color 
 squares (PNG format), carefully crafted and visually graded into 14 
